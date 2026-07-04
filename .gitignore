@@ -1,0 +1,16 @@
+./venv
+/venv
+venv
+Fisher_surface_closedform.npz
+/Fisher
+./Fisher_surface_realdata.npz
+Fisher_surface_realdata.npz
+oscilloscope_measurement.ipynb
+statistics.ipynb
+tt_correlation.ipynb
+tt_measurement.ipynb
+
+./oscilloscope_measurement.ipynb
+./statistics.ipynb
+./tt_correlation.ipynb
+./tt_measurement.ipynb
